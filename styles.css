@@ -12,13 +12,26 @@
 
 /* universal selector */
 * {
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
 }
 
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--text);font-size:17.5px;line-height:1.65;color:var(--body);background:#F3F1EA;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background-color .6s linear}
+html {
+    scroll-behavior:smooth;
+    -webkit-text-size-adjust:100%;
+}
+
+body {
+    font-family:var(--text);
+    font-size:17.5px;
+    line-height:1.65;
+    color:var(--body);
+    background:#F3F1EA;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    transition:background-color .6s linear;
+}
 img,svg{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
